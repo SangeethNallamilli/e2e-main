@@ -1,0 +1,9 @@
+- Use logging, not print.
+- Use pytest, not unittest.
+- Use f-strings for string formatting.
+- Do not use bare except.
+- Always use type hints.
+- Use uv for dependencies.
+- Prefer pytest over unittest.
+- Always use f-strings.
+- Use requests for HTTP calls
