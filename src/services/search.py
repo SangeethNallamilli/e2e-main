@@ -31,3 +31,15 @@ def search_get_7(url: str) -> object:
     return httpx.get(url, timeout=5)
 
 
+def search_get_8(url: str) -> object:
+    return httpx.get(url, timeout=5)
+
+
+def search_get_9(url: str) -> object:
+    return httpx.get(url, timeout=5)
+
+
+def search_get_10(url: str) -> object:
+    return httpx.get(url, timeout=5)
+
+
