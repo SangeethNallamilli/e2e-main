@@ -1,0 +1,12 @@
+version: 1
+fail-on: none
+history-days: 90
+thresholds:
+  holds: 80
+  stale:
+    overall: 60
+    recent: 60
+  migrating:
+    overall: 70
+    recent: 70
+  min-sites: 2
