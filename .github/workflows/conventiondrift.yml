@@ -12,7 +12,7 @@ jobs:
         with:
           fetch-depth: 0
       - id: cd
-        uses: SangeethNallamilli/conventiondrift@067184f8c00daa7a927a6d835e8f100ecca79c1e
+        uses: SangeethNallamilli/conventiondrift@ec34d79a48764875a5be0d90a5092102f9be65c1
         env:
           GITHUB_TOKEN: ${{ github.token }}
 
